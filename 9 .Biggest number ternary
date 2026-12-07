@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <conio.h>
+main()
+{
+int a, b, big;
+clrscr();
+printf("Enter two numbers: ");
+scanf("%d %d", &a, &b);
+big = (a > b) ? a : b;
+printf("\nBiggest number is : %d", big);
+getch();
+}
